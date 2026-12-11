@@ -7,7 +7,7 @@
     <link rel="icon" href="data:," />
     <title>錦霖禮儀有限公司 JINLIN｜全台葬儀・臨終諮詢・悼念儀式規劃｜24小時禮儀服務 0925-851-234</title>
     <meta name="description" content="錦霖禮儀有限公司 JINLIN 位於台灣新北市，服務地區全台，由禮儀經理黃耀緯帶領專業禮儀團隊，提供臨終諮詢關懷、悼念儀式規劃與全程葬儀禮儀服務。24 小時服務專線：0925-851-234，家人需要的時候，我們都在。" />
-    <meta name="keywords" content="錦霖禮儀有限公司,錦霖,JINLIN,全台葬儀,全台禮儀社,新北葬儀,新北禮儀社,葬儀社,禮儀服務,臨終諮詢,臨終關懷,悼念儀式,告別式規劃,黃耀緯,24小時葬儀" />
+    <meta name="keywords" content="錦霖禮儀有限公司,錦霖,JINLIN,全台葬儀,全台禮儀社,新北葬儀,新北禮儀社,葬儀社,禮儀服務,臨終諮詢,臨終關懷,悼念儀式,告別式規劃,黃耀緯,24小時葬儀,家人臨終前準備,家人剛過世,第一通電話" />
     <meta name="robots" content="index, follow" />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content="zh_TW" />
@@ -324,7 +324,26 @@
       .faq .ans a:hover { text-decoration: underline; }
 
       /* Article — 給家屬的提醒 */
-      .article { max-width: 760px; }
+      .series-head { max-width: 760px; }
+      .series-nav { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+      .series-nav a {
+        display: inline-flex; align-items: center; min-height: 44px;
+        padding: 8px 16px; border: 1px solid var(--line); border-radius: 999px;
+        background: var(--card); color: var(--text); text-decoration: none;
+        font-size: .94rem; font-weight: 500;
+      }
+      .series-nav a:hover { border-color: var(--gold); color: var(--ink); }
+      @media (prefers-color-scheme: dark) { .series-nav a:hover { color: var(--text); } }
+      .series-nav a span { color: var(--gold); font-weight: 700; margin-right: 8px; }
+      .article { max-width: 760px; scroll-margin-top: 24px; }
+      .article-label {
+        color: var(--gold); font-weight: 700; letter-spacing: .28em;
+        font-size: .88rem; margin: 0 0 10px;
+      }
+      .article-second {
+        margin-top: 64px; padding-top: 58px;
+        border-top: 1px solid var(--line);
+      }
       .article .lead p { margin: 0 0 1em; font-size: 1.03rem; }
       .article .lead p:last-child { margin-bottom: 0; }
       .prep { margin-top: 36px; border-top: 1px solid var(--line); }
@@ -589,11 +608,20 @@
 
       <section id="prepare" class="alt">
         <div class="wrap">
-          <article class="article">
+          <div class="sec-head series-head">
+            <div class="rule" aria-hidden="true"></div>
+            <h2>給家屬的提醒</h2>
+            <p>兩篇短短的提醒，陪家屬慢慢來 — 一篇是家人臨終前可以先準備的事，一篇是家人剛過世時，第一通電話可以怎麼說。</p>
+            <nav class="series-nav" aria-label="給家屬的提醒文章">
+              <a href="#prepare-before"><span>第一篇</span>家人臨終前，家屬可以先準備的 5 件事</a>
+              <a href="#prepare-after"><span>第二篇</span>家人剛過世，第一通電話要說什麼</a>
+            </nav>
+          </div>
+          <article class="article" id="prepare-before">
             <div class="sec-head" style="margin-bottom:26px">
-              <div class="rule" aria-hidden="true"></div>
+              <p class="article-label">第一篇</p>
               <h2>家人臨終前，家屬可以先準備的 5 件事</h2>
-              <p>給家屬的提醒 — 慢慢來，一件一件完成就好。</p>
+              <p>慢慢來，一件一件完成就好。</p>
             </div>
             <div class="lead">
               <p>當家人身體越來越虛弱，很多家屬心裡其實都知道，時間可能不多了。</p>
@@ -649,6 +677,84 @@
             <div class="article-sign">
               <p class="sig-brand">錦霖禮儀有限公司 JINLIN</p>
               <p>禮儀經理 黃耀緯｜24 小時服務<br />電話：<a href="tel:+886925851234">0925-851-234</a></p>
+            </div>
+          </article>
+
+          <article class="article article-second" id="prepare-after">
+            <div class="sec-head" style="margin-bottom:26px">
+              <p class="article-label">第二篇</p>
+              <h2>家人剛過世，第一通電話要說什麼</h2>
+              <p>不用想得很完整，慢慢說就好。</p>
+            </div>
+            <div class="lead">
+              <p>家人剛離開的時候，心裡一定很慌。</p>
+              <p>腦袋一片空白，也是正常的。</p>
+              <p>這時候要打第一通電話，常常不知道從哪裡說起。</p>
+              <p>其實不用想得很完整。</p>
+              <p>先想好下面這 5 件事，慢慢說就好。</p>
+            </div>
+            <div class="prep">
+              <div class="prep-item">
+                <span class="prep-num" aria-hidden="true">一</span>
+                <h3>先深呼吸，不用急著一次講完</h3>
+                <div class="txt">
+                  <p>先停一下，深呼吸幾次。</p>
+                  <p>不用急著把所有事情一次講完。</p>
+                  <p>想到什麼，先說什麼就好。</p>
+                  <p>說到一半哭出來，也沒關係。</p>
+                </div>
+              </div>
+              <div class="prep-item">
+                <span class="prep-num" aria-hidden="true">二</span>
+                <h3>說清楚人在哪裡，和現在的狀況</h3>
+                <div class="txt">
+                  <p>先說家人現在在哪裡。</p>
+                  <p>是在醫院，還是在家中。</p>
+                  <p>再簡單說現在的狀況。</p>
+                  <p>例如剛剛過世，或是醫生已經宣告了。</p>
+                  <p>這樣對方才知道，接下來要怎麼幫忙。</p>
+                </div>
+              </div>
+              <div class="prep-item">
+                <span class="prep-num" aria-hidden="true">三</span>
+                <h3>問遺體現在安置在哪裡、接下來會去哪裡</h3>
+                <div class="txt">
+                  <p>可以問一句：現在安置在哪裡？</p>
+                  <p>再問：接下來會送去哪裡？</p>
+                  <p>知道人在哪裡，心裡會比較踏實。</p>
+                  <p>如果一時聽不懂，也可以請對方慢慢說。</p>
+                </div>
+              </div>
+              <div class="prep-item">
+                <span class="prep-num" aria-hidden="true">四</span>
+                <h3>把下一步記下來，聽不懂就再問一次</h3>
+                <div class="txt">
+                  <p>對方說的下一步，先記下來。</p>
+                  <p>用手機記，或寫在紙上都可以。</p>
+                  <p>聽不懂的地方，就再問一次。</p>
+                  <p>不用不好意思。</p>
+                  <p>問清楚，比自己猜來得安心。</p>
+                </div>
+              </div>
+              <div class="prep-item">
+                <span class="prep-num" aria-hidden="true">五</span>
+                <h3>把諮詢電話存好，半夜也可以打</h3>
+                <div class="txt">
+                  <p>把諮詢電話存進手機裡。</p>
+                  <p>半夜想到問題，也可以打。</p>
+                  <p>不用等到天亮，也不用一個人想。</p>
+                  <p>有人可以問，心裡會穩一點。</p>
+                </div>
+              </div>
+            </div>
+            <div class="article-close">
+              <p>這幾天很難熬。</p>
+              <p>一步一步來就好。</p>
+              <p>先把眼前這一通電話打完，其他的慢慢再說。</p>
+            </div>
+            <div class="article-sign">
+              <p class="sig-brand">錦霖禮儀有限公司 JINLIN</p>
+              <p>24 小時服務｜服務地區：全台<br />電話：<a href="tel:+886925851234">0925-851-234</a></p>
             </div>
           </article>
         </div>
