@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://vjb7yz55rp-ai.github.io/jinlin/sitemap.xml
